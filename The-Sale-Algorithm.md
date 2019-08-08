@@ -1,7 +1,7 @@
 # The Sale Algorithm
 by [jasoninirio](https://github.com/jasoninirio)
 
-The purpose of The Sale Algorithm is to promote Capto's guaranteed sale policy. Using a series of custom mathmatical models, the tool would be able to calculate the maximized amount for both the user and the site.
+The purpose of The Sale Algorithm is to promote Capto's guaranteed sale policy. Using a series of custom mathematical models, the tool would be able to calculate the maximized amount for both the user and the site.
 
 ## Software Support
 
@@ -12,4 +12,6 @@ The purpose of The Sale Algorithm is to promote Capto's guaranteed sale policy. 
 
 - Currently No Version Available
 
-# Table of Contents
+# Coming Up with the Model
+
+A fundamental establishment of the Sale Algorithm would be to consider shipping costs and other variables (storage, etc.)

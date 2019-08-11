@@ -6,12 +6,7 @@ The purpose of The Sale Algorithm is to promote Capto's guaranteed sale policy. 
 ## Software Support
 
 * [Matlab](https://www.mathworks.com/help/index.html) - To test algorithms
-* [SemVer](https://semver.org/) - Versioning model
-
-## Versioning
-
-- Currently No Version Available
 
 # Coming Up with the Model
 
-A fundamental establishment of the Sale Algorithm would be to consider shipping costs and other variables (storage, etc.)
+A fundamental establishment of the Sale Algorithm would be to consider shipping costs and other variables (storage, etc.). However, we will be using assumptions throughout the model's development. 

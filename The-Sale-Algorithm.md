@@ -10,3 +10,8 @@ The purpose of The Sale Algorithm is to promote Capto's guaranteed sale policy. 
 # Coming Up with the Model
 
 A fundamental establishment of the Sale Algorithm would be to consider shipping costs and other variables (storage, etc.). However, we will be using assumptions throughout the model's development. 
+
+Assumptions:
+* All shipping costs are the same (using max shipping cost)
+* Cost of storage is static (using max storage cost)
+* Cost of ----

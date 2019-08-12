@@ -14,4 +14,4 @@ A fundamental establishment of the Sale Algorithm would be to consider shipping 
 Assumptions:
 * All shipping costs are the same (using max shipping cost)
 * Cost of storage is static (using max storage cost)
-* Cost of ----
+* Constant Security fund (for emergency and insurance)
